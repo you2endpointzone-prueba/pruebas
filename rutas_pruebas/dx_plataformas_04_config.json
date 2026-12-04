@@ -1,7 +1,7 @@
 [
     {
         "name": "Lazaro a patio dx",
-        "category": "Arcelomital",
+        "category": "AAarcelomital",
         "waypoints": [
             {
                 "lat": 17.953764898056193,
@@ -23,7 +23,7 @@
     },
     {
         "name": "Lazaro a León",
-        "category": "Arcelomital",
+        "category": "AAarcelomital",
         "waypoints": [
             {
                 "lat": 17.953764898056193,
@@ -109,7 +109,7 @@
     },
     {
         "name": "Lazaro silao",
-        "category": "Arcelomital",
+        "category": "AAarcelomital",
         "waypoints": [
             {
                 "lat": 17.953764898056193,
