@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Dx Lazaro a  Serviacero Tubulares",
+        "category": "Drive Maps",
+        "waypoints": [
+            {
+                "lat": 17.9692335,
+                "lng": -102.1899445
+            },
+            {
+                "lat": 19.7485731,
+                "lng": -101.3194592
+            },
+            {
+                "lat": 21.0768021,
+                "lng": -101.6708927
+            }
+        ]
+    }
+]
